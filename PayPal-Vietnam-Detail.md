@@ -187,6 +187,14 @@ Các hàng hóa hoặc giao dịch sau đây không đủ điều kiện cho ch�
 * Hàng hóa được gửi sau khi PayPal đã khuyến nghị bạn không nên gửi hàng
 * Vé du lịch mua từ hãng lữ hành trong đó (1) người mua khiếu nại (với Paypal hoặc tổ chức tài chính của họ) rằng đây là [Giao dịch trái phép](https://www.paypal.com/vn/webapps/mpp/ua/useragreement-full?locale.x=vi_VN#protection-unauth) và (2) khiếu nại này đã được nộp lên trước ngày khởi hành hơn 24 giờ.
 
+### Một số chính sách khác cho người bán và doanh nghiệp:
+* [Chính sách Cửa hàng PayPal](https://www.paypal.com/vn/webapps/mpp/ua/paypalshops-full?locale.x=vi_VN)
+* [Thỏa thuận dịch vụ thanh toán bằng thẻ trực tuyến PayPal](https://www.paypal.com/vn/webapps/mpp/ua/pocpsa-full?locale.x=vi_VN)
+* [Thỏa thuận thực thể thương mại](https://www.paypal.com/vn/webapps/mpp/ua/ceagreement-full?locale.x=vi_VN)
+* [Thỏa thuận về phương thức thanh toán thay thế của PayPal](https://www.paypal.com/vn/webapps/mpp/ua/apm-tnc?locale.x=vi_VN)
+* [Thỏa thuận nhận tiền và chuyển tiền tự động PayPal](https://www.paypal.com/vn/webapps/mpp/ua/recpymt-full?locale.x=vi_VN)
+* [Phụ lục về bảo vệ dữ liệu dành cho các sản phẩm xử lý thẻ của PayPal](https://www.paypal.com/vn/webapps/mpp/ua/bt-data-protection?locale.x=vi_VN)
+* [Thỏa thuận Thanh toán hàng loạt của PayPal](https://www.paypal.com/vn/webapps/mpp/ua/paypal-payouts-agreement?locale.x=vi_VN)
 
 # BIỂU PHÍ
 ## BIỂU PHÍ CHO NGƯỜI MUA
