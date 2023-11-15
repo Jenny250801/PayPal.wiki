@@ -1,0 +1,2 @@
+# Chính sách
+## Người mua
