@@ -220,8 +220,7 @@ Mức phí cho tất cả giao dịch quy đổi tiền tệ khác là 3%.
 ![image](https://github.com/Jenny250801/PayPal/assets/147646148/dcf55d47-6ea4-4d5f-a5fe-55afac630846)
 
 
-## Phí dành cho người bán
-
+## PHÍ DÀNH CHO NGƯỜI BÁN
 ### Nhận giao dịch quốc tế
 ![image](https://github.com/Jenny250801/PayPal/assets/147646148/5366e83b-c73e-45e2-81e5-a10305ae2fde)
 
