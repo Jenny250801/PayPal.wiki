@@ -228,7 +228,7 @@ Mức phí cho tất cả giao dịch quy đổi tiền tệ khác là 3%.
 
 ![image](https://github.com/Jenny250801/PayPal/assets/147646148/e936db1b-cd5b-41d5-9a23-3199fa135ac1)
 
-## Phí áp dụng cho Phương thức thanh toán thay thế
+### Phí áp dụng cho Phương thức thanh toán thay thế
 
 Paypal có thể cho phép khách hàng của bạn chọn bất kỳ phương thức thanh toán thay thế (APM) nào được liệt kê trong thỏa thuận APM của Paypal khi thanh toán để thanh toán giao dịch mua hàng cho bạn.
 
